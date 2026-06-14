@@ -1,0 +1,6 @@
+{
+  "name": "TTGT Business Platform",
+  "description": "TTGT (Think Today Grow Tomorrow) helps local offline businesses expand their reach through digital sales channels with onboarding, catalog management, and growth consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
